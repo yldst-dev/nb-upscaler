@@ -1,0 +1,5 @@
+[application]
+name = "nanobanana-upscaler"
+
+[web.app]
+title = "AI 이미지 업스케일러"

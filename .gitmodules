@@ -1,0 +1,3 @@
+[submodule "ui/v2-design-system"]
+	path = ui/v2-design-system
+	url = https://github.com/yldst-dev/v2-design-system.git
